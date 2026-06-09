@@ -1,0 +1,18 @@
+{
+  "summary": {
+    "total_leads_scraped": 250,
+    "verified_emails": 229,
+    "verification_rate": 91.6,
+    "leads_enriched": 250,
+    "leads_pushed_to_crm": 171,
+    "conversion_rate": 68.4,
+    "pipeline_duration_seconds": 0.02
+  },
+  "quality_metrics": {
+    "avg_lead_score": 0,
+    "hot_leads": 0,
+    "warm_leads": 0,
+    "cold_leads": 0
+  },
+  "timestamp": "2026-06-09T10:00:25.442909"
+}
